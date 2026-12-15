@@ -1,6 +1,7 @@
 # war wt 资源解包与整理工具集
 
 对 War Thunder 游戏资源包进行解包、导出、分类与挂载整理的脚本工具集。
+Deepseek V4.1flash Qwen4-35B-A3B共贡献约85%
 
 ## 功能
 
@@ -23,4 +24,4 @@
 - `tools\config\wt_ext_cli.exe`：Warthunder-Open-Source-Foundation/wt_ext_cli（预编译版）。
 - `tools\models\daelib\lib\daKernel-dev.dll`：Dagor Engine 解压内核。
 
-可再生产物（`output/`、`tools/work/`、`tools/logs/`、`__pycache__/` 等）不纳入仓库，见 `.gitignore`。
+可再生产物（`output/`、`tools/work/`、`tools/logs/`、`__pycache__/` 等）不纳入仓库，见 `.gitignore`。B
