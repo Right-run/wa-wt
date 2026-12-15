@@ -20,9 +20,8 @@ Deepseek V4.1flash Qwen4-35B-A3B共贡献约85%
 
 单独转换 .grp：拖拽文件至 `tools\models\convert.bat`。
 
-## 第三方组件
+## 项目内核
 
-- `tools\config\wt_ext_cli.exe`：Warthunder-Open-Source-Foundation/wt_ext_cli（预编译版）。
-- `tools\models\daelib\lib\daKernel-dev.dll`：Dagor Engine 解压内核。
+- `tools\config\wt_ext_cli.exe`：Warthunder-Open-Source-Foundation/wt_ext_cli。
+- `tools\models\daelib\lib\daKernel-dev.dll`：Dagor Engine。
 
-可再生产物（`output/`、`tools/work/`、`tools/logs/`、`__pycache__/` 等）不纳入仓库，见 `.gitignore`。B
